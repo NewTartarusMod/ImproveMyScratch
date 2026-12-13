@@ -1,6 +1,6 @@
 # ImproveMyScratch
 
-Live demo: [noahscratch493.github.io/ImproveMyScratch/](https://noahscratch493.github.io/ImproveMyScratch/)
+Live demo: [NewTartarusMod.github.io/ImproveMyScratch/](https://NewTartarusMod.github.io/ImproveMyScratch/)
 
 ImproveMyScratch helps Scratch users discover trending projects, tutorials, and ideas all in one dark mode dashboard.
 
